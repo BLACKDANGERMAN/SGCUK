@@ -1,0 +1,606 @@
+* {
+   padding: 0;
+   box-sizing: border-box;
+   margin: 0;
+
+}
+
+.flex {
+   display: flex;
+
+}
+
+header {
+   display: flex;
+   width: 100%;
+   height: 8rem;
+   justify-content: space-between;
+   align-items: center;
+   background: rgba(14, 110, 229, 0.863);
+   box-shadow: 2rem 4rem 9rem;
+   z-index: 99;
+   position: relative;
+}
+
+header .logo,
+img {
+   width: 6rem;
+   margin-bottom: 1rem;
+   margin-left: 1rem;
+   margin-top: 1rem;
+
+
+}
+
+header .navbar:hover {
+   margin-right: 2rem;
+   border: 1px solid rgba(0, 0, 0, 0);
+   width: 9rem;
+   justify-content: center;
+   text-align: center;
+   border-radius: 5px;
+   background-color: rgb(6, 109, 211);
+   box-shadow: -2rem 2rem 9rem;
+   margin-top: 2rem;
+
+}
+
+header .navbar ul {
+   list-style: none;
+   margin-right: 2rem;
+   display: block;
+}
+
+header .navbar ul li {
+   color: white;
+}
+
+header .navbar ul li:hover {
+
+   cursor: pointer;
+   color: goldenrod;
+   padding: 1px;
+   background: rgba(255, 255, 255, 0.445);
+   border-radius: 8px;
+
+}
+
+/* block active  */
+
+.section {
+   display: none;
+}
+
+.active-section {
+   display: block;
+   opacity: 1;
+   transition: all 0.5s ease;
+}
+
+.navbar li.active {
+   background-color: rgba(255, 255, 255, 0.4);
+}
+
+.top {
+   margin-top: 1rem;
+}
+
+/* accueil */
+.centre-accueil {
+   display: flex;
+   margin-right: 3rem;
+   margin-left: 2rem;
+   justify-content: center;
+   align-items: center;
+   gap: 1rem;
+   background: rgb(8, 88, 236);
+
+   border-radius: 8px;
+   text-align: center;
+}
+
+.texte1 {
+   margin-top: 2rem;
+   margin-bottom: 1.6rem;
+   margin-left: 1rem;
+
+}
+
+.texte1 h1 {
+   color: white;
+   text-align: center;
+   margin-bottom: 1rem;
+   transition: all 0.5s ease-in-out;
+   margin-left: 3rem;
+
+}
+
+.texte1 h3 {
+   margin-left: 2rem;
+}
+
+.centre-accueil img {
+   width: 20rem;
+   margin-right: .2rem;
+}
+
+/* phase suivante block information  */
+.texte2 {
+   margin-top: 2rem;
+   margin-bottom: 1.6rem;
+   margin-left: 1rem;
+}
+
+.texte2 h1 {
+
+   text-align: center;
+   margin-bottom: 1rem;
+   transition: all 0.5s ease-in-out;
+   margin-left: 3rem;
+
+}
+
+.texte2 h3 {
+   margin-left: 2rem;
+}
+
+.centre-information img {
+   width: 20rem;
+   margin-right: .2rem;
+}
+
+.presentation {
+   display: flex;
+   margin-right: 3rem;
+   margin-left: 2rem;
+   justify-content: space-between;
+   align-items: center;
+   gap: 1rem;
+   background: rgb(8, 88, 236);
+   border-radius: 0 10rem 0rem 6rem;
+   text-align: center;
+   border: 1px solid red;
+
+}
+
+.presentation .p {
+   background-color: rgba(13, 81, 141, 0.847);
+   color: rgb(252, 249, 246);
+   margin-left: 2rem;
+   margin-right: 2rem;
+   margin-top: 2rem;
+   margin-bottom: 2rem;
+   border-radius: 8px 3rem;
+   font-size: 1.2rem;
+
+}
+
+.presentation img {
+   border-radius: 9px;
+   height: 50%;
+   width: 350%;
+   margin-left: 3rem;
+   margin-right: 2rem;
+   animation: im 10s infinite;
+
+}
+
+/* presentation cantine  */
+.p-cantine {
+   justify-content: space-between;
+   align-items: center;
+   margin-left: 2rem;
+   margin-right: 3rem;
+   background-color: rgb(255, 213, 0);
+   box-shadow: inset 0 2rem 43rem 3rem rgba(240, 234, 234, 0.676);
+   border: none;
+   font-size: 1.3rem;
+   color: rgba(0, 2, 2, 0.537);
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   overflow: hidden;
+   border-radius: 8px;
+}
+
+.p-cantine p {
+   margin-left: 2rem;
+   margin-top: 1rem;
+}
+
+.p-cantine img {
+   margin-right: 2rem;
+   scale: 5.5;
+}
+
+/* presentation suite 2 */
+.p-cantine2 {
+   margin-top: 1rem;
+}
+
+.p-cantine2 h2 {
+   text-align: center;
+   margin-bottom: 1rem;
+   text-decoration: underline;
+   color: rgb(20, 167, 138);
+
+}
+
+.p-cantine2 P {
+   text-align: center;
+   font-size: 1.2rem;
+   font-style: italic;
+   margin-bottom: 1rem;
+}
+
+.p-cantine2 h3 {
+   text-align: center;
+   font-size: 1.4rem;
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   text-decoration: underline rgba(0, 238, 255, 0.696);
+   color: rgba(13, 81, 141, 0.847);
+}
+
+.conteneur-choix {
+   display: flex;
+   gap: 1rem;
+   margin-left: 2rem;
+   margin-right: 5rem;
+
+}
+
+.conteneur-choix .choix {
+   display: block;
+   background-color: black;
+   color: white;
+   border-radius: 9px;
+   padding: 1rem 2rem;
+   text-align: center;
+   align-items: center;
+   cursor: pointer;
+   border-radius: 1rem solid violet;
+   margin-top: 1rem;
+}
+
+.conteneur-choix .choix:hover {
+   background-color: blueviolet;
+   color: rgb(239, 233, 233);
+   transform: scale(1.1);
+   transition: all 0.5s ease-in-out;
+   border-radius: 3rem .2rem .2rem 3rem;
+   box-shadow: inset 3rem 2rem 9rem rgba(245, 222, 179, 0.402);
+}
+
+.conteneur-choix .choix h4 {
+   background-color: blueviolet;
+   border-radius: 3rem .2rem .2rem 3rem;
+   width: 100%;
+   margin-bottom: .6rem;
+
+}
+
+.conteneur-choix .choix a {
+   cursor: pointer;
+}
+
+/* block reponse active */
+.reponse {
+   position: fixed;
+   top: 0;
+   left: 0;
+   width: 100%;
+   height: 100%;
+   backdrop-filter: blur(19px);
+   /* effet flou */
+   background: rgba(0, 0, 0, 0.3);
+   /* léger assombrissement */
+   display: none;
+   /* caché par défaut */
+   justify-content: center;
+   align-items: center;
+   z-index: 999;
+   border: 1px solid red;
+   padding: 3rem 4rem;
+   text-align: center;
+   overflow-wrap: break-word;
+}
+
+.modal {
+   justify-content: center;
+   background-color: tomato;
+   box-shadow: inset 0 2rem 43rem 3rem rgba(8, 8, 8, 0.676);
+   border-radius: 9px;
+   padding: 50px 20px;
+   margin-right: 6rem;
+}
+
+.modal h2 {
+   margin-bottom: 1rem;
+   color: white;
+}
+
+.modal button {
+   padding: 1rem 2rem;
+   border-radius: 9px;
+   background: #008cff;
+   border: none;
+   margin-top: 1rem;
+}
+
+.modal button:hover {
+   background-color: blueviolet;
+   color: white;
+   cursor: pointer;
+   transform: scale(1.1);
+   transition: all 0.5s ease-in-out;
+}
+
+.reponse-1 p {
+   color: black;
+}
+
+.reponse-1 ol {
+   color: black;
+}
+
+/* partie reserver au block commentaire */
+.commentaire {
+   margin-top: 3rem;
+   margin-left: 1.6rem;
+}
+
+
+.commentaire-box {
+
+   justify-content: center;
+   text-align: center;
+   background: #008cff;
+   width: 100%;
+   box-shadow: inset 0 2rem 43rem 3rem rgba(8, 71, 159, 0.973);
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+dialog {
+   border: none;
+   border-radius: 8px;
+   padding: 20px;
+   box-shadow: 0 0 10px rgba(100, 35, 35, 0.3);
+   backdrop-filter: blur(100px);
+}
+
+.btn-D {
+   justify-content: center;
+   background-color: rgba(137, 43, 226, 0.906);
+   border-radius: 3.6rem;
+   padding: 1rem 2rem;
+   color: yellowgreen;
+   margin-top: 1rem;
+   border: red solid 1.4px ;
+   margin-bottom: 1rem ;
+}
+.btn-D:hover {
+   background-color: rgb(107, 17, 192);
+   color: white;
+   cursor: pointer;
+   transform: scale(1.1);
+   transition: all 0.5s ease-in-out;
+}  
+dialog{
+   padding: 4rem 3rem ;
+   align-items: center ;
+   backdrop-filter: blur(100px);
+   
+}
+dialog input[type="text"] {
+   width: 100%;
+   padding: 0.5rem;
+   margin: 1rem 0;
+   border: 1px solid #ccc;
+   border-radius: 4px;
+   box-sizing: border-box;
+
+}
+.envoyer {
+   justify-content: center;
+   background-color: rgba(34, 139, 34, 0.906);
+   border-radius: 3.6rem;
+   padding: 1rem .2rem;
+   color: white;
+   margin-top: 1rem;
+   border: green solid 1.4px ;
+   margin-bottom: 1rem ;
+}
+/* footer  */
+footer {
+   padding: 1rem 2rem ;
+   background: rosybrown;
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+   text-align: center;
+   color: wheat;
+}
+footer li {
+   list-style: none;
+   margin-bottom: .7rem ;
+   transition: all 0.9s ease;
+}
+footer li:hover {
+   color: blueviolet;
+   cursor: pointer;
+}  
+footer a{
+   text-decoration: none;
+   color: #000;
+   cursor: pointer;
+   transition: all 0.9s ease;
+}
+footer a:hover {
+   color: blueviolet;
+   cursor: pointer;
+}
+.nous-suivre i{
+   font-size: .8rem ;
+   background-color: whitesmoke;
+   padding: .6rem .4rem ;
+   margin-bottom: .7rem;
+   border-radius: 50%;
+}
+.nous-suivre i:hover {
+   background-color: blueviolet;
+   color: white;
+   cursor: pointer;
+   transform: scale(1.1);
+   transition: all 0.5s ease-in-out;
+}
+
+/* fin du block de la page  principale  */
+
+
+/* deuxieme section menu-du jour  */
+.main-menu-du-jour .flex {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   gap: 2rem;
+   margin-left: 2rem;
+   margin-right: 3rem;
+   margin-top: 2rem;
+}
+.main-menu-du-jour .box-menu {
+   background-color: rgba(14, 110, 229, 0.863);
+   box-shadow:  0 2rem 43rem .2rem rgba(122, 105, 105, 0.621);
+   border-radius:0 0px;
+   padding: 1rem 7rem;
+   height: auto;
+   text-align: center;
+   color: white;
+   margin-right: 2rem ;
+   
+}
+.main-menu-du-jour .block-menue .text3 {
+   width: 100%;
+   padding: 1rem 2rem ;
+   color: yellowgreen;
+   cursor: pointer;
+   text-align: center ;
+   background: #008cff;
+   border-radius: 8px ;
+   margin-top: 1rem ;
+   margin-bottom: 1rem ;
+   margin-right: 1.8rem ;
+   transition: all0 .7s ease-in-out;
+  }
+  .main-menu-du-jour .block-menue .text3:hover {
+   background-color: blueviolet;
+   color: white;
+   cursor: pointer;
+   
+   transition: all 0.7s ease-in;
+   margin-right: 1.8rem ;
+}
+/*  naviation sur le menu */
+.main-menu-du-jour .block-menue .naviglist ul{
+display: flex;
+list-style: none ;
+gap: 4rem ;
+
+}
+.naviglist ul li{
+   cursor: pointer;
+   border-radius: 9px ;
+   padding: .5rem 1rem ;
+   background-color: rgba(255, 255, 255, 0.445);
+   color: rgb(10, 131, 230);
+   box-shadow: inset 0 3rem rgba(0, 0, 0, 0.3) ;
+   margin-top: 1rem ;
+   margin-bottom: 2rem ;
+}
+.naviglist ul li:hover {
+   background-color: blueviolet;
+   color: white;
+   cursor: pointer;
+   transform: scale(1.1);
+   transition: all 0.5s ease-in-out;
+}
+.menuesC {
+   width: 100%;
+   display: flex;
+
+}
+.menuesC .card {
+   width: 100%;
+   display: none ;
+
+}
+.menuesC .active-card {
+   display: block ;
+}
+/* menue carte pour repas  */
+
+.cartes-repas{
+   display: flex;
+   flex-wrap: wrap;
+   gap: 2rem;
+   
+   
+   margin-top: 1rem ;
+   width: 100%;
+}
+.cartes-repas .repas{
+  
+   */ background-color: rgba(116, 131, 149, 0.139);
+   box-shadow:  0 2rem 43rem .2rem rgba(122, 105, 105, 0.621); */
+   text-align: center ;
+   padding: 1% 1% ;
+   margin-bottom: .8rem ;
+   border-radius: 9px ;
+   box-shadow: 0  0 4rem 0.5rem white ; 
+   width: 250px ;
+   margin: 10px;
+   box-sizing: border-box;
+   border: 1px solid red;
+  
+
+}
+ .repas .imgrepas{
+width: 100%;
+height: 190px;
+}
+.cartes-repas .repas .imgrepas img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.cartes-repas .repas h3{
+   margin-top: .6rem ;
+   color: rgb(10, 131, 230);
+   margin-bottom: .6rem ;
+}
+.cartes-repas .repas button{
+   justify-content: center;
+   background-color: rgba(34, 139, 34, 0.906);
+   border-radius: 3.6rem;
+   padding: .6rem .4rem ;
+   color: white;  
+   border: none ;
+   margin-top: .8rem ;
+}
+.cartes-repas .repas button:hover{
+   background-color: blueviolet;
+   color: white;
+   cursor: pointer;
+   
+   transition: all 0.5s ease-in-out;
+}
+
+.cartes-repas .repas span{
+   color:olive;
+
+}
+  .cartes-repas .repas p{
+   color: rgb(209, 131, 36);
+  }
+
+  /* flexibiliter du block carte menu  */
+
+ 
